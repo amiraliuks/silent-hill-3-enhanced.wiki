@@ -12,13 +12,13 @@ This project focuses on improving and preserving the Silent Hill 3 PC port throu
 
 ## Pages
 
-- [Installation](../../wiki/Installing-SH3Enhanced)
-- [Configuration](../../wiki/Configuration)
-- [Supported Executables](../../wiki/Supported-Executables)
-- [Patch Documentation](../../wiki/Patch-Documentation)
-- [Reverse Engineering Notes](../../wiki/Reverse-Engineering-Notes)
-- [Memory Addresses](../../wiki/Memory-Addresses)
-- [Building From Source](../../wiki/Building-From-Source)
-- [Troubleshooting](../../wiki/Troubleshooting)
-- [Contributing](../../wiki/Contributing)
-- [Credits and References](../../wiki/Credits-and-References)
+- [Installation](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Installing-SH3Enhanced)
+- [Configuration](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Configuration)
+- [Supported Executables](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Supported-Executables)
+- [Patch Documentation](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Patch-Documentation)
+- [Reverse Engineering Notes](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Reverse-Engineering-Notes)
+- [Memory Addresses](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Memory-Addresses)
+- [Building From Source](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Building-From-Source)
+- [Troubleshooting](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Troubleshooting)
+- [Contributing](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Contributing)
+- [Credits and References](https://github.com/amiraliuks/silent-hill-3-enhanced/wiki/Credits-and-References)
