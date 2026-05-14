@@ -12,7 +12,7 @@ This project focuses on improving and preserving the Silent Hill 3 PC port throu
 
 ## Pages
 
-- [Installation](../../wiki/Installation)
+- [Installation](../../wiki/Installing-SH3Enhanced)
 - [Configuration](../../wiki/Configuration)
 - [Supported Executables](../../wiki/Supported-Executables)
 - [Patch Documentation](../../wiki/Patch-Documentation)
