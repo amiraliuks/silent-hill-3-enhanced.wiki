@@ -34,14 +34,13 @@ No launcher or external mod manager is required.
 ## Updating
 
 To update:
-
-Replace the old files with the new release files
-Keep your existing SH3Enhanced.ini if you want to preserve settings
+- Replace the old files with the new release files
+- Keep your existing SH3Enhanced.ini if you want to preserve settings
 
 ---
 
 ## Notes
-= The project currently targets the original PC executable
+- The project currently targets the original PC executable
 - Some antivirus software may falsely flag ASI loaders
 - Other mods or wrappers may conflict with SH3Enhanced
 
